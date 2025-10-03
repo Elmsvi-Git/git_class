@@ -1,0 +1,2 @@
+fitst line of file 2
+second line of file 2
