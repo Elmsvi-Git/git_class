@@ -3,3 +3,9 @@ issue = ""
 print(issue)
 print("HELLLOOOOO")
 
+def main():
+    {
+
+
+    }
+
